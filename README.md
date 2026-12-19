@@ -4,7 +4,13 @@ DocBox 不內建書源。複製下方訂閱網址，在「書庫 → ＋ → 新
 
 ## 訂閱網址
 
-建議先試下載包，含好讀 8 個分類、Standard Ebooks、Project Gutenberg 全站與中文目錄、4 條漫畫規則。共 15 條，無需輸入帳密。
+**完整訂閱**　共 32 條不重複規則，含漫畫、試閱、OPDS 和需登入的 Z-Library。使用 DocBox Android 2.4.5-test.13 或更新版本。
+
+```text
+https://raw.githubusercontent.com/yuzlyn/book-source/main/all.json
+```
+
+**免登入下載包**　含好讀 8 個分類、Standard Ebooks、Project Gutenberg 全站與中文目錄、4 條漫畫規則。共 15 條，無需輸入帳密。
 
 ```text
 https://raw.githubusercontent.com/yuzlyn/book-source/main/DocBox-downloads.json
@@ -39,7 +45,9 @@ https://raw.githubusercontent.com/yuzlyn/book-source/main/DocBox-downloads.json
 
 「管理書源」會標示「需登入」或「可選擇登入」。點選書源 → 登入，核對 HTTPS 網域後再輸入帳密。請勿將帳號、密碼或 Cookie 寫入規則或傳到 GitHub。
 
-[Z-Library 實驗性範本](zlibrary.template.json) 需自行下載，僅在本機將 `books.example` 換成自己核對過的站點網域，保留 `#zlibrary`，再從檔案匯入。範本未提供鏡像，不接受直接用範本網址登入。舊版 `zlibrary+` 快捷方式已移除，舊規則請用此範本重新匯入。表單要求伺服器回傳登入 Cookie，瀏覽器驗證及額外登入步驟無法處理。未以真實帳號驗證。
+完整訂閱已包含 [Z-Library 實驗性規則](zlibrary.template.json)。首次使用進入「設定 → 書庫 → 管理書源 → Z-Library → 登入」，填入你已核對的 HTTPS 站點首頁並點「完成」。確認畫面顯示的網域後，再輸入帳密。`zlibrary.invalid` 是佔位網域，不會用它登入或搜尋。登入狀態只保留在記憶體，訂閱更新保留已設定的網址。舊版 `zlibrary+` 使用者請匯入完整訂閱並停用舊項目。
+
+只支援靜態結果與回傳登入 Cookie 的表單。瀏覽器驗證、額外驗證步驟或網站版面差異可能導致失敗。未以真實帳號驗證。
 
 ## 中文與漫畫
 
@@ -69,3 +77,7 @@ https://raw.githubusercontent.com/yuzlyn/book-source/main/DocBox-downloads.json
 | 寶可夢 | 官方《寶可夢大集結》英文漫畫四話，可下載到 DocBox 離線閱讀。 |
 
 豆瓣閱讀規則參考 [aoaostar/legado](https://github.com/aoaostar/legado) 的搜尋入口，改用 DocBox 的 JSON 路徑和靜態網頁選擇器。會將原關鍵字傳至豆瓣，僅取前十筆。套裝取第一個可試讀分冊，部分書目沒有公開正文。其餘五條規則在裝置上比對作品目錄。此包不含腳本。
+
+## 維護訂閱
+
+修改分包 JSON 後執行 `python3 build.py`，將產生的 `all.json` 與分包一同提交。組合時依完整識別網址去重，同站不同 `#` 分類各自保留。

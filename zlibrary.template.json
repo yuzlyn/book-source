@@ -1,5 +1,5 @@
 {
-  "baseUrl": "https://books.example/#zlibrary",
+  "baseUrl": "https://zlibrary.invalid/",
   "name": "Z-Library",
   "auth": {
     "type": "form",
@@ -7,14 +7,14 @@
     "usernameField": "email",
     "passwordField": "password",
     "sessionCookie": "remix_userkey",
-    "optional": true,
     "fields": {
       "action": "login",
       "site_mode": "books",
       "isModal": "true",
       "gg_json_mode": "1",
       "redirectUrl": "{{origin}}"
-    }
+    },
+    "userOrigin": true
   },
   "searchUrl": "/s/{{keyPath}}?page={{page}}",
   "ruleSearch": {

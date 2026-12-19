@@ -1,0 +1,658 @@
+[
+  {
+    "name": "好讀 · 奇幻小說",
+    "baseUrl": "https://www.haodoo.net/#scifi",
+    "bookSourceGroup": "繁中 EPUB",
+    "filterLocal": true,
+    "searchUrl": "/?M=hd&P=scifi",
+    "ruleSearch": {
+      "bookList": "@css:a[href^=\"?M=book&P=\"], a[href^=\"?M=Share&P=\"]",
+      "name": "text##^[【《]|[】》]$##",
+      "bookUrl": "href",
+      "author": "previousFont##艾西莫夫##艾西莫夫（阿西莫夫）"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "@css:input[onclick^=\"DownloadEpub(\"]@onclick##(?m)^DownloadEpub\\('([A-Za-z])([A-Za-z0-9_-]+)'\\);?$##/PDB/$1/$2.epub",
+      "tocUrl": "@css:input[onclick^=\"ReadOnline(\"]@onclick##(?m)^ReadOnline\\('([A-Za-z0-9_-]+)',\\s*'([a-zA-Z]+)'\\);?$##/?M=u&P=$1:{{index}}&L=$2",
+      "volumeNames": "@css:input[onclick^=\"ReadOnline(\"]@previousText##(?m)^[【《]|[】》]$##"
+    },
+    "ruleToc": {
+      "lineList": "#SourceText@text"
+    },
+    "ruleContent": {
+      "content": "#SourceText@text"
+    }
+  },
+  {
+    "name": "好讀 · 小說園地",
+    "baseUrl": "https://www.haodoo.net/#fiction",
+    "bookSourceGroup": "繁中 EPUB",
+    "filterLocal": true,
+    "searchUrl": "/?M=hd&P=fiction",
+    "ruleSearch": {
+      "bookList": "@css:a[href^=\"?M=book&P=\"], a[href^=\"?M=Share&P=\"]",
+      "name": "text##^[【《]|[】》]$##",
+      "bookUrl": "href",
+      "author": "previousFont##艾西莫夫##艾西莫夫（阿西莫夫）"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "@css:input[onclick^=\"DownloadEpub(\"]@onclick##(?m)^DownloadEpub\\('([A-Za-z])([A-Za-z0-9_-]+)'\\);?$##/PDB/$1/$2.epub",
+      "tocUrl": "@css:input[onclick^=\"ReadOnline(\"]@onclick##(?m)^ReadOnline\\('([A-Za-z0-9_-]+)',\\s*'([a-zA-Z]+)'\\);?$##/?M=u&P=$1:{{index}}&L=$2",
+      "volumeNames": "@css:input[onclick^=\"ReadOnline(\"]@previousText##(?m)^[【《]|[】》]$##"
+    },
+    "ruleToc": {
+      "lineList": "#SourceText@text"
+    },
+    "ruleContent": {
+      "content": "#SourceText@text"
+    }
+  },
+  {
+    "name": "好讀 · 世紀百強",
+    "baseUrl": "https://www.haodoo.net/#100",
+    "bookSourceGroup": "繁中 EPUB",
+    "filterLocal": true,
+    "searchUrl": "/?M=hd&P=100",
+    "ruleSearch": {
+      "bookList": "@css:a[href^=\"?M=book&P=\"], a[href^=\"?M=Share&P=\"]",
+      "name": "text##^[【《]|[】》]$##",
+      "bookUrl": "href",
+      "author": "previousFont##艾西莫夫##艾西莫夫（阿西莫夫）"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "@css:input[onclick^=\"DownloadEpub(\"]@onclick##(?m)^DownloadEpub\\('([A-Za-z])([A-Za-z0-9_-]+)'\\);?$##/PDB/$1/$2.epub",
+      "tocUrl": "@css:input[onclick^=\"ReadOnline(\"]@onclick##(?m)^ReadOnline\\('([A-Za-z0-9_-]+)',\\s*'([a-zA-Z]+)'\\);?$##/?M=u&P=$1:{{index}}&L=$2",
+      "volumeNames": "@css:input[onclick^=\"ReadOnline(\"]@previousText##(?m)^[【《]|[】》]$##"
+    },
+    "ruleToc": {
+      "lineList": "#SourceText@text"
+    },
+    "ruleContent": {
+      "content": "#SourceText@text"
+    }
+  },
+  {
+    "name": "好讀 · 歷史煙雲",
+    "baseUrl": "https://www.haodoo.net/#history",
+    "bookSourceGroup": "繁中 EPUB",
+    "filterLocal": true,
+    "searchUrl": "/?M=hd&P=history",
+    "ruleSearch": {
+      "bookList": "@css:a[href^=\"?M=book&P=\"], a[href^=\"?M=Share&P=\"]",
+      "name": "text##^[【《]|[】》]$##",
+      "bookUrl": "href",
+      "author": "previousFont##艾西莫夫##艾西莫夫（阿西莫夫）"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "@css:input[onclick^=\"DownloadEpub(\"]@onclick##(?m)^DownloadEpub\\('([A-Za-z])([A-Za-z0-9_-]+)'\\);?$##/PDB/$1/$2.epub",
+      "tocUrl": "@css:input[onclick^=\"ReadOnline(\"]@onclick##(?m)^ReadOnline\\('([A-Za-z0-9_-]+)',\\s*'([a-zA-Z]+)'\\);?$##/?M=u&P=$1:{{index}}&L=$2",
+      "volumeNames": "@css:input[onclick^=\"ReadOnline(\"]@previousText##(?m)^[【《]|[】》]$##"
+    },
+    "ruleToc": {
+      "lineList": "#SourceText@text"
+    },
+    "ruleContent": {
+      "content": "#SourceText@text"
+    }
+  },
+  {
+    "name": "好讀 · 武俠小說",
+    "baseUrl": "https://www.haodoo.net/#martial",
+    "bookSourceGroup": "繁中 EPUB",
+    "filterLocal": true,
+    "searchUrl": "/?M=hd&P=martial",
+    "ruleSearch": {
+      "bookList": "@css:a[href^=\"?M=book&P=\"], a[href^=\"?M=Share&P=\"]",
+      "name": "text##^[【《]|[】》]$##",
+      "bookUrl": "href",
+      "author": "previousFont##艾西莫夫##艾西莫夫（阿西莫夫）"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "@css:input[onclick^=\"DownloadEpub(\"]@onclick##(?m)^DownloadEpub\\('([A-Za-z])([A-Za-z0-9_-]+)'\\);?$##/PDB/$1/$2.epub",
+      "tocUrl": "@css:input[onclick^=\"ReadOnline(\"]@onclick##(?m)^ReadOnline\\('([A-Za-z0-9_-]+)',\\s*'([a-zA-Z]+)'\\);?$##/?M=u&P=$1:{{index}}&L=$2",
+      "volumeNames": "@css:input[onclick^=\"ReadOnline(\"]@previousText##(?m)^[【《]|[】》]$##"
+    },
+    "ruleToc": {
+      "lineList": "#SourceText@text"
+    },
+    "ruleContent": {
+      "content": "#SourceText@text"
+    }
+  },
+  {
+    "name": "好讀 · 懸疑小說",
+    "baseUrl": "https://www.haodoo.net/#mystery",
+    "bookSourceGroup": "繁中 EPUB",
+    "filterLocal": true,
+    "searchUrl": "/?M=hd&P=mystery",
+    "ruleSearch": {
+      "bookList": "@css:a[href^=\"?M=book&P=\"], a[href^=\"?M=Share&P=\"]",
+      "name": "text##^[【《]|[】》]$##",
+      "bookUrl": "href",
+      "author": "previousFont##艾西莫夫##艾西莫夫（阿西莫夫）"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "@css:input[onclick^=\"DownloadEpub(\"]@onclick##(?m)^DownloadEpub\\('([A-Za-z])([A-Za-z0-9_-]+)'\\);?$##/PDB/$1/$2.epub",
+      "tocUrl": "@css:input[onclick^=\"ReadOnline(\"]@onclick##(?m)^ReadOnline\\('([A-Za-z0-9_-]+)',\\s*'([a-zA-Z]+)'\\);?$##/?M=u&P=$1:{{index}}&L=$2",
+      "volumeNames": "@css:input[onclick^=\"ReadOnline(\"]@previousText##(?m)^[【《]|[】》]$##"
+    },
+    "ruleToc": {
+      "lineList": "#SourceText@text"
+    },
+    "ruleContent": {
+      "content": "#SourceText@text"
+    }
+  },
+  {
+    "name": "好讀 · 言情小說",
+    "baseUrl": "https://www.haodoo.net/#romance",
+    "bookSourceGroup": "繁中 EPUB",
+    "filterLocal": true,
+    "searchUrl": "/?M=hd&P=romance",
+    "ruleSearch": {
+      "bookList": "@css:a[href^=\"?M=book&P=\"], a[href^=\"?M=Share&P=\"]",
+      "name": "text##^[【《]|[】》]$##",
+      "bookUrl": "href",
+      "author": "previousFont##艾西莫夫##艾西莫夫（阿西莫夫）"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "@css:input[onclick^=\"DownloadEpub(\"]@onclick##(?m)^DownloadEpub\\('([A-Za-z])([A-Za-z0-9_-]+)'\\);?$##/PDB/$1/$2.epub",
+      "tocUrl": "@css:input[onclick^=\"ReadOnline(\"]@onclick##(?m)^ReadOnline\\('([A-Za-z0-9_-]+)',\\s*'([a-zA-Z]+)'\\);?$##/?M=u&P=$1:{{index}}&L=$2",
+      "volumeNames": "@css:input[onclick^=\"ReadOnline(\"]@previousText##(?m)^[【《]|[】》]$##"
+    },
+    "ruleToc": {
+      "lineList": "#SourceText@text"
+    },
+    "ruleContent": {
+      "content": "#SourceText@text"
+    }
+  },
+  {
+    "name": "好讀 · 隨身智囊",
+    "baseUrl": "https://www.haodoo.net/#wisdom",
+    "bookSourceGroup": "繁中 EPUB",
+    "filterLocal": true,
+    "searchUrl": "/?M=hd&P=wisdom",
+    "ruleSearch": {
+      "bookList": "@css:a[href^=\"?M=book&P=\"], a[href^=\"?M=Share&P=\"]",
+      "name": "text##^[【《]|[】》]$##",
+      "bookUrl": "href",
+      "author": "previousFont##艾西莫夫##艾西莫夫（阿西莫夫）"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "@css:input[onclick^=\"DownloadEpub(\"]@onclick##(?m)^DownloadEpub\\('([A-Za-z])([A-Za-z0-9_-]+)'\\);?$##/PDB/$1/$2.epub",
+      "tocUrl": "@css:input[onclick^=\"ReadOnline(\"]@onclick##(?m)^ReadOnline\\('([A-Za-z0-9_-]+)',\\s*'([a-zA-Z]+)'\\);?$##/?M=u&P=$1:{{index}}&L=$2",
+      "volumeNames": "@css:input[onclick^=\"ReadOnline(\"]@previousText##(?m)^[【《]|[】》]$##"
+    },
+    "ruleToc": {
+      "lineList": "#SourceText@text"
+    },
+    "ruleContent": {
+      "content": "#SourceText@text"
+    }
+  },
+  {
+    "bookSourceName": "Standard Ebooks · EPUB",
+    "bookSourceUrl": "https://standardebooks.org/#epub",
+    "searchUrl": "/ebooks?query={{key}}&page={{page}}",
+    "ruleSearch": {
+      "bookList": "@css:main.ebooks li[typeof='schema:Book']",
+      "name": "p:not(.author) a@text",
+      "bookUrl": "about",
+      "author": "p.author@text"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "@css:a.epub[href$=\".epub\"]:not([href$=\"_advanced.epub\"])@href"
+    }
+  },
+  {
+    "name": "Project Gutenberg · EPUB",
+    "baseUrl": "https://www.gutenberg.org/#epub",
+    "searchUrl": "/ebooks/search/?query={{key}}",
+    "ruleSearch": {
+      "bookList": "@css:li.booklink",
+      "name": "span.title@text",
+      "author": "span.subtitle@text",
+      "bookUrl": "a.link@href"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "@css:a.featured-format-link[href$=\".epub3.images\"]@href",
+      "fileFormat": "@css:a.featured-format-link[href$=\".epub3.images\"]@href##^.+$##epub"
+    }
+  },
+  {
+    "name": "Project Gutenberg · 中文 EPUB",
+    "baseUrl": "https://www.gutenberg.org/#zh",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/browse/languages/zh",
+    "ruleSearch": {
+      "bookList": "@css:li.pgdbetext a[href^=\"/ebooks/\"]",
+      "name": "text",
+      "bookUrl": "href##^/ebooks/([0-9]+)$##/cache/epub/$1/pg$1.epub"
+    }
+  },
+  {
+    "name": "xkcd · 繁體中文",
+    "baseUrl": "https://xkcd.tw/",
+    "bookSourceGroup": "中文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/",
+    "ruleSearch": {
+      "bookList": "@css:#strip_list a[href^=\"/\"]",
+      "name": "text",
+      "bookUrl": "href"
+    },
+    "type": "comic",
+    "ruleContent": {
+      "content": "@css:img[src^=\"/strip/\"]@src"
+    }
+  },
+  {
+    "name": "Pepper&Carrot · 中文漫畫",
+    "baseUrl": "https://www.peppercarrot.com/cn/",
+    "bookSourceGroup": "中文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/cn/webcomics/peppercarrot.html",
+    "ruleSearch": {
+      "bookList": "@css:a#peppercarrot",
+      "name": "text",
+      "bookUrl": "href",
+      "author": "text##^.+$##David Revoy"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "-@css:figure.translated figcaption a[href*=\"/cn/webcomic/ep\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img[src*=\"/low-res/cn_Pepper-and-Carrot\"]@src"
+    },
+    "ruleBookInfo": {
+      "coverUrl": "a[href*=\"/webcomic/ep01_\"] img@src"
+    }
+  },
+  {
+    "name": "Pepper&Carrot · 英文漫畫",
+    "baseUrl": "https://www.peppercarrot.com/en/",
+    "bookSourceGroup": "英文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/en/webcomics/peppercarrot.html",
+    "ruleSearch": {
+      "bookList": "@css:a#peppercarrot",
+      "name": "text##^.+$##Pepper & Carrot",
+      "bookUrl": "href",
+      "author": "text##^.+$##David Revoy"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "-@css:figure figcaption a[href*=\"/en/webcomic/ep\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img[src*=\"/low-res/en_Pepper-and-Carrot\"]@src"
+    },
+    "ruleBookInfo": {
+      "coverUrl": "a[href*=\"/webcomic/ep01_\"] img@src"
+    }
+  },
+  {
+    "name": "Pokémon UNITE · 官方英文漫畫",
+    "baseUrl": "https://unite.pokemon.com/en-us/",
+    "searchUrl": "/en-us/manga/",
+    "bookSourceGroup": "漫畫",
+    "filterLocal": true,
+    "ruleSearch": {
+      "bookList": "@css:a.main-nav__anchor[href=\"../manga/\"]",
+      "name": "text##^.+$##寶可夢大集結 Pokémon UNITE",
+      "bookUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img.manga__page-image@src"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "@css:a.manga-card__title",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    }
+  },
+  {
+    "name": "三民 · 沙丘六部曲（繁中試閱）",
+    "baseUrl": "https://www.sanmin.com.tw/#dune",
+    "searchUrl": "/search/index/?ct=K&qu=法蘭克%20赫伯特",
+    "bookSourceGroup": "科幻",
+    "filterLocal": true,
+    "ruleSearch": {
+      "bookList": "@css:.CoverBox a[href=\"/product/index/012814263\"], .CoverBox a[href=\"/product/index/015982749\"], .CoverBox a[href=\"/product/index/009716587\"], .CoverBox a[href=\"/product/index/009716551\"], .CoverBox a[href=\"/product/index/009716550\"], .CoverBox a[href=\"/product/index/009716553\"]",
+      "name": "img@alt##^([^【]+).*##$1 · 試閱",
+      "bookUrl": "href",
+      "author": "img@alt##^.+$##法蘭克・赫伯特",
+      "coverUrl": "img@data-src",
+      "intro": "img@alt##^.+$##繁中書摘・僅含公開試閱段落"
+    },
+    "ruleContent": {
+      "content": "@css:.IntroSection:has(h2:contains(書摘/試閱)) .SectionBody@html"
+    }
+  },
+  {
+    "name": "三民 · 基地七部曲（繁中試閱）",
+    "baseUrl": "https://www.sanmin.com.tw/#foundation",
+    "searchUrl": "/search/index/?ct=K&qu=基地%20艾西莫夫",
+    "bookSourceGroup": "科幻",
+    "filterLocal": true,
+    "ruleSearch": {
+      "bookList": "@css:.CoverBox a[href=\"/product/index/009704493\"], .CoverBox a[href=\"/product/index/009704494\"], .CoverBox a[href=\"/product/index/009704495\"], .CoverBox a[href=\"/product/index/009704481\"], .CoverBox a[href=\"/product/index/009704482\"], .CoverBox a[href=\"/product/index/009704479\"], .CoverBox a[href=\"/product/index/009704480\"]",
+      "name": "img@alt##（.*$## · 阿西莫夫／艾西莫夫 · 試閱",
+      "bookUrl": "href",
+      "author": "img@alt##^.+$##艾西莫夫",
+      "coverUrl": "img@data-src",
+      "intro": "img@alt##^.+$##繁中書摘・僅含公開試閱段落"
+    },
+    "ruleContent": {
+      "content": "@css:.IntroSection:has(h2:contains(書摘/試閱)) .SectionBody@html"
+    }
+  },
+  {
+    "name": "豆瓣閱讀 · 單本試讀（簡中）",
+    "baseUrl": "https://read.douban.com/#samples",
+    "searchUrl": "/j/search?start=0&limit=10&query={{key}}",
+    "bookSourceGroup": "科幻",
+    "filterLocal": false,
+    "ruleSearch": {
+      "bookList": "$",
+      "name": "$.title##^(.+)$##$1 · 試讀",
+      "bookUrl": "$.id##^([0-9]+)$##/reader/ebook/$1/",
+      "author": "$.author",
+      "coverUrl": "$.cover",
+      "intro": "$.title##^.+$##公開試讀，套裝取第一個可試讀分冊。"
+    },
+    "ruleContent": {
+      "content": "article@textNodes"
+    },
+    "ruleBookInfo": {
+      "tocUrl": "a.btn[href^=\"/reader/ebook/\"].0@href"
+    }
+  },
+  {
+    "name": "古騰堡 · Isaac Asimov（英文 EPUB）",
+    "baseUrl": "https://www.gutenberg.org/#author35316",
+    "searchUrl": "/ebooks/author/35316",
+    "bookSourceGroup": "科幻",
+    "filterLocal": true,
+    "ruleSearch": {
+      "bookList": "@css:a.link[href^=\"/ebooks/\"]:has(img.cover-thumb)",
+      "name": ".title@text##^(.+)$##$1 · 阿西莫夫／艾西莫夫",
+      "bookUrl": "href##^/ebooks/([0-9]+)$##/cache/epub/$1/pg$1.epub",
+      "author": ".subtitle@text",
+      "coverUrl": "img@src"
+    }
+  },
+  {
+    "name": "古騰堡 · Frank Herbert（英文 EPUB）",
+    "baseUrl": "https://www.gutenberg.org/#author25754",
+    "searchUrl": "/ebooks/author/25754",
+    "bookSourceGroup": "科幻",
+    "filterLocal": true,
+    "ruleSearch": {
+      "bookList": "@css:a.link[href^=\"/ebooks/\"]:has(img.cover-thumb)",
+      "name": ".title@text##^(.+)$##$1 · 赫伯特",
+      "bookUrl": "href##^/ebooks/([0-9]+)$##/cache/epub/$1/pg$1.epub",
+      "author": ".subtitle@text",
+      "coverUrl": "img@src"
+    }
+  },
+  {
+    "name": "古詩集 · 古文典籍",
+    "baseUrl": "https://www.gushiji.org/",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/guwen",
+    "ruleSearch": {
+      "bookList": "@css:.m-cate-box a[href^=\"/guwen/b\"]",
+      "name": "text##^.*《(.*)》$##$1",
+      "bookUrl": "href",
+      "author": "em@text"
+    },
+    "ruleToc": {
+      "chapterList": "@css:.plist li a[href^=\"/guwen/\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:.m-article-cn p@text"
+    }
+  },
+  {
+    "name": "國學夢 · 經史與小說",
+    "baseUrl": "https://www.guoxuemeng.com/",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/guoxue/",
+    "ruleSearch": {
+      "bookList": "@css:.ihot dd a[href*=\"/guoxue/\"]:not(:contains(白话文)), .fpic a[title]:has(img[src*=\"lcover\"]):not([title=\"四大名著\"])",
+      "name": "text",
+      "bookUrl": "href",
+      "coverUrl": "img@src"
+    },
+    "ruleToc": {
+      "chapterList": "@css:.gxllist4 li a[href$=\".html\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:.lacontent p@text"
+    }
+  },
+  {
+    "name": "古文島 · 古籍",
+    "baseUrl": "https://www.guwendao.net/",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/guwen/",
+    "ruleSearch": {
+      "bookList": "@css:#right1 a[href^=\"/guwen/book_\"]",
+      "name": "text",
+      "bookUrl": "href"
+    },
+    "ruleToc": {
+      "chapterList": "@css:a[href^=\"/guwen/bookv_\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:div.contson[id^=\"contson\"] p@text"
+    }
+  },
+  {
+    "name": "維基文庫 · 章回小說",
+    "baseUrl": "https://zh.wikisource.org/#novels",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/wiki/Portal:小说",
+    "ruleSearch": {
+      "bookList": "@css:#mw-content-text a[title=\"西遊記\"], #mw-content-text a[title=\"紅樓夢\"], #mw-content-text a[title=\"三國演義\"], #mw-content-text a[title=\"封神演義\"], #mw-content-text a[title=\"鏡花緣\"], #mw-content-text a[title=\"儒林外史\"]",
+      "name": "title",
+      "bookUrl": "href"
+    },
+    "ruleToc": {
+      "chapterList": "@css:#mw-content-text a[title*=\"/第\"][title$=\"回\"], #mw-content-text a[title^=\"封神演義/卷\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:.mw-parser-output > p, .mw-parser-output > dl > dd, .mw-parser-output > .poem p, .prp-pages-output p, .prp-pages-output > dl > dd, .prp-pages-output .mw-heading > h2@text##\\x{200B}##"
+    },
+    "header": {
+      "User-Agent": "DocBox/2.4.5 (https://github.com/yuzlyn/DocBox)"
+    }
+  },
+  {
+    "name": "維基文庫 · 魯迅",
+    "baseUrl": "https://zh.wikisource.org/#luxun",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/wiki/Author:魯迅",
+    "ruleSearch": {
+      "bookList": "@css:#mw-content-text a[title=\"吶喊\"], #mw-content-text a[title=\"彷徨\"], #mw-content-text a[title=\"朝花夕拾\"], #mw-content-text a[title=\"故事新編\"]",
+      "name": "title",
+      "bookUrl": "href",
+      "author": "title##^.+$##魯迅"
+    },
+    "ruleToc": {
+      "chapterList": "@css:.ws-summary li a[href^=\"/wiki/\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:.mw-parser-output > p, .mw-parser-output > dl > dd, .mw-parser-output > .poem p, .prp-pages-output p, .prp-pages-output > dl > dd, .prp-pages-output .mw-heading > h2@text##\\x{200B}##"
+    },
+    "header": {
+      "User-Agent": "DocBox/2.4.5 (https://github.com/yuzlyn/DocBox)"
+    }
+  },
+  {
+    "name": "MiniFantasyTheater · 迷你奇幻劇場",
+    "baseUrl": "https://www.peppercarrot.com/en/#mini",
+    "bookSourceGroup": "英文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/en/webcomics/miniFantasyTheater.html",
+    "ruleSearch": {
+      "bookList": "@css:a#miniFantasyTheater",
+      "name": "text##^.+$##迷你奇幻劇場 MiniFantasyTheater",
+      "bookUrl": "href",
+      "author": "text##^.+$##David Revoy"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "-@css:figure figcaption a[href*=\"/en/miniFantasyTheater/\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img.mft-cv-image[src*=\"/low-res/panels/\"]@src"
+    }
+  },
+  {
+    "name": "Sandra and Woo · 漫畫",
+    "baseUrl": "https://www.sandraandwoo.com/",
+    "bookSourceGroup": "英文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/archive/",
+    "ruleSearch": {
+      "bookList": "@css:a[href=\"/archive/\"][title]",
+      "name": "title##: Comic Archive$##",
+      "bookUrl": "href"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "-@css:.archive-title a:not([href*=\"/2000/01/01/\"])",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img[src^=\"/comics/\"]@src"
+    }
+  },
+  {
+    "name": "Gaia · 漫畫",
+    "baseUrl": "https://www.sandraandwoo.com/gaia/",
+    "bookSourceGroup": "英文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/gaia/archive/",
+    "ruleSearch": {
+      "bookList": "@css:a[href=\"/gaia/archive/\"][title]",
+      "name": "title##: Comic Archive$##",
+      "bookUrl": "href"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "-@css:.archive-title a:not([href*=\"/2000/01/01/\"])",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img[src^=\"/gaia/comics/\"]@src"
+    }
+  },
+  {
+    "name": "Project Gutenberg · OPDS",
+    "opdsUrl": "https://www.gutenberg.org/ebooks/search.opds/",
+    "searchUrl": "?query={{key}}&start_index={{startIndex}}",
+    "pageSize": 25,
+    "subsection": true
+  },
+  {
+    "bookSourceName": "Standard Ebooks · Chapters",
+    "bookSourceUrl": "https://standardebooks.org/",
+    "searchUrl": "/ebooks?query={{key}}&page={{page}}",
+    "ruleSearch": {
+      "bookList": "@css:main.ebooks li[typeof='schema:Book']",
+      "name": "p:not(.author) a@text",
+      "bookUrl": "about",
+      "author": "p.author@text"
+    },
+    "ruleBookInfo": {
+      "coverUrl": "meta[property='og:image']@content",
+      "intro": "div[property='schema:description']@text",
+      "tocUrl": "a.list@href"
+    },
+    "ruleToc": {
+      "chapterList": "@css:#toc a[href^='text/chapter-']",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "main p@text"
+    }
+  },
+  {
+    "name": "xkcd · Randall Munroe",
+    "baseUrl": "https://xkcd.com/",
+    "type": "comic",
+    "filterLocal": true,
+    "searchUrl": "/archive/",
+    "ruleSearch": {
+      "bookList": "@css:#middleContainer a[title]",
+      "name": "text",
+      "bookUrl": "href"
+    },
+    "ruleContent": {
+      "content": "#comic img@src"
+    }
+  },
+  {
+    "baseUrl": "https://zlibrary.invalid/",
+    "name": "Z-Library",
+    "auth": {
+      "type": "form",
+      "path": "/rpc.php",
+      "usernameField": "email",
+      "passwordField": "password",
+      "sessionCookie": "remix_userkey",
+      "fields": {
+        "action": "login",
+        "site_mode": "books",
+        "isModal": "true",
+        "gg_json_mode": "1",
+        "redirectUrl": "{{origin}}"
+      },
+      "userOrigin": true
+    },
+    "searchUrl": "/s/{{keyPath}}?page={{page}}",
+    "ruleSearch": {
+      "bookList": "@css:z-bookcard[href*=/book/]||@css:.resItemBox, tr.bookRow, #booksList .item",
+      "name": "[slot=title]@text||title||h3 a@text||.title@text||td[itemprop=name]@text",
+      "author": "[slot=author]@text||author||.authors a@text||[itemprop=author]@text",
+      "bookUrl": "href||a[href*=/book/]@href",
+      "downloadUrl": "download||a[href*=/dl/]@href",
+      "fileFormat": "extension||.property_extension@text"
+    },
+    "ruleBookInfo": {
+      "downloadUrl": "a[href*=/dl/]@href",
+      "fileFormat": ".book-property__extension@text||.property_extension@text||z-cover@extension"
+    }
+  }
+]
