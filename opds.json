@@ -1,0 +1,7 @@
+{
+  "name": "Project Gutenberg · OPDS",
+  "opdsUrl": "https://www.gutenberg.org/ebooks/search.opds/",
+  "searchUrl": "?query={{key}}&start_index={{startIndex}}",
+  "pageSize": 25,
+  "subsection": true
+}

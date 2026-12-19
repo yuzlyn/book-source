@@ -1,0 +1,32 @@
+{
+  "baseUrl": "https://books.example/#zlibrary",
+  "name": "Z-Library",
+  "auth": {
+    "type": "form",
+    "path": "/rpc.php",
+    "usernameField": "email",
+    "passwordField": "password",
+    "sessionCookie": "remix_userkey",
+    "optional": true,
+    "fields": {
+      "action": "login",
+      "site_mode": "books",
+      "isModal": "true",
+      "gg_json_mode": "1",
+      "redirectUrl": "{{origin}}"
+    }
+  },
+  "searchUrl": "/s/{{keyPath}}?page={{page}}",
+  "ruleSearch": {
+    "bookList": "@css:z-bookcard[href*=/book/]||@css:.resItemBox, tr.bookRow, #booksList .item",
+    "name": "[slot=title]@text||title||h3 a@text||.title@text||td[itemprop=name]@text",
+    "author": "[slot=author]@text||author||.authors a@text||[itemprop=author]@text",
+    "bookUrl": "href||a[href*=/book/]@href",
+    "downloadUrl": "download||a[href*=/dl/]@href",
+    "fileFormat": "extension||.property_extension@text"
+  },
+  "ruleBookInfo": {
+    "downloadUrl": "a[href*=/dl/]@href",
+    "fileFormat": ".book-property__extension@text||.property_extension@text||z-cover@extension"
+  }
+}

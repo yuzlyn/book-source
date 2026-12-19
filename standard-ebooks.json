@@ -1,0 +1,22 @@
+{
+  "bookSourceName": "Standard Ebooks · Chapters",
+  "bookSourceUrl": "https://standardebooks.org/",
+  "searchUrl": "/ebooks?query={{key}}&page={{page}}",
+  "ruleSearch": {
+    "bookList": "@css:main.ebooks li[typeof='schema:Book']",
+    "name": "p:not(.author) a@text",
+    "bookUrl": "about",
+    "author": "p.author@text"
+  },
+  "ruleBookInfo": {
+    "coverUrl": "meta[property='og:image']@content",
+    "intro": "div[property='schema:description']@text",
+    "tocUrl": "a.list@href"
+  },
+  "ruleToc": {
+    "chapterList": "@css:#toc a[href^='text/chapter-']",
+    "chapterName": "text",
+    "chapterUrl": "href"
+  },
+  "ruleContent": { "content": "main p@text" }
+}

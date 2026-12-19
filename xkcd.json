@@ -1,0 +1,13 @@
+{
+  "name": "xkcd · Randall Munroe",
+  "baseUrl": "https://xkcd.com/",
+  "type": "comic",
+  "filterLocal": true,
+  "searchUrl": "/archive/",
+  "ruleSearch": {
+    "bookList": "@css:#middleContainer a[title]",
+    "name": "text",
+    "bookUrl": "href"
+  },
+  "ruleContent": { "content": "#comic img@src" }
+}

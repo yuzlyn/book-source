@@ -1,0 +1,108 @@
+[
+  {
+    "name": "三民 · 沙丘六部曲（繁中試閱）",
+    "baseUrl": "https://www.sanmin.com.tw/#dune",
+    "searchUrl": "/search/index/?ct=K&qu=法蘭克%20赫伯特",
+    "bookSourceGroup": "科幻",
+    "filterLocal": true,
+    "ruleSearch": {
+      "bookList": "@css:.CoverBox a[href=\"/product/index/012814263\"], .CoverBox a[href=\"/product/index/015982749\"], .CoverBox a[href=\"/product/index/009716587\"], .CoverBox a[href=\"/product/index/009716551\"], .CoverBox a[href=\"/product/index/009716550\"], .CoverBox a[href=\"/product/index/009716553\"]",
+      "name": "img@alt##^([^【]+).*##$1 · 試閱",
+      "bookUrl": "href",
+      "author": "img@alt##^.+$##法蘭克・赫伯特",
+      "coverUrl": "img@data-src",
+      "intro": "img@alt##^.+$##繁中書摘・僅含公開試閱段落"
+    },
+    "ruleContent": {
+      "content": "@css:.IntroSection:has(h2:contains(書摘/試閱)) .SectionBody@html"
+    }
+  },
+  {
+    "name": "三民 · 基地七部曲（繁中試閱）",
+    "baseUrl": "https://www.sanmin.com.tw/#foundation",
+    "searchUrl": "/search/index/?ct=K&qu=基地%20艾西莫夫",
+    "bookSourceGroup": "科幻",
+    "filterLocal": true,
+    "ruleSearch": {
+      "bookList": "@css:.CoverBox a[href=\"/product/index/009704493\"], .CoverBox a[href=\"/product/index/009704494\"], .CoverBox a[href=\"/product/index/009704495\"], .CoverBox a[href=\"/product/index/009704481\"], .CoverBox a[href=\"/product/index/009704482\"], .CoverBox a[href=\"/product/index/009704479\"], .CoverBox a[href=\"/product/index/009704480\"]",
+      "name": "img@alt##（.*$## · 阿西莫夫／艾西莫夫 · 試閱",
+      "bookUrl": "href",
+      "author": "img@alt##^.+$##艾西莫夫",
+      "coverUrl": "img@data-src",
+      "intro": "img@alt##^.+$##繁中書摘・僅含公開試閱段落"
+    },
+    "ruleContent": {
+      "content": "@css:.IntroSection:has(h2:contains(書摘/試閱)) .SectionBody@html"
+    }
+  },
+  {
+    "name": "豆瓣閱讀 · 單本試讀（簡中）",
+    "baseUrl": "https://read.douban.com/#samples",
+    "searchUrl": "/j/search?start=0&limit=10&query={{key}}",
+    "bookSourceGroup": "科幻",
+    "filterLocal": false,
+    "ruleSearch": {
+      "bookList": "$",
+      "name": "$.title##^(.+)$##$1 · 試讀",
+      "bookUrl": "$.id##^([0-9]+)$##/reader/ebook/$1/",
+      "author": "$.author",
+      "coverUrl": "$.cover",
+      "intro": "$.title##^.+$##公開試讀，套裝取第一個可試讀分冊。"
+    },
+    "ruleContent": {
+      "content": "article@textNodes"
+    },
+    "ruleBookInfo": {
+      "tocUrl": "a.btn[href^=\"/reader/ebook/\"].0@href"
+    }
+  },
+  {
+    "name": "古騰堡 · Isaac Asimov（英文 EPUB）",
+    "baseUrl": "https://www.gutenberg.org/#author35316",
+    "searchUrl": "/ebooks/author/35316",
+    "bookSourceGroup": "科幻",
+    "filterLocal": true,
+    "ruleSearch": {
+      "bookList": "@css:a.link[href^=\"/ebooks/\"]:has(img.cover-thumb)",
+      "name": ".title@text##^(.+)$##$1 · 阿西莫夫／艾西莫夫",
+      "bookUrl": "href##^/ebooks/([0-9]+)$##/cache/epub/$1/pg$1.epub",
+      "author": ".subtitle@text",
+      "coverUrl": "img@src"
+    }
+  },
+  {
+    "name": "古騰堡 · Frank Herbert（英文 EPUB）",
+    "baseUrl": "https://www.gutenberg.org/#author25754",
+    "searchUrl": "/ebooks/author/25754",
+    "bookSourceGroup": "科幻",
+    "filterLocal": true,
+    "ruleSearch": {
+      "bookList": "@css:a.link[href^=\"/ebooks/\"]:has(img.cover-thumb)",
+      "name": ".title@text##^(.+)$##$1 · 赫伯特",
+      "bookUrl": "href##^/ebooks/([0-9]+)$##/cache/epub/$1/pg$1.epub",
+      "author": ".subtitle@text",
+      "coverUrl": "img@src"
+    }
+  },
+  {
+    "name": "Pokémon UNITE · 官方英文漫畫",
+    "baseUrl": "https://unite.pokemon.com/en-us/",
+    "searchUrl": "/en-us/manga/",
+    "bookSourceGroup": "漫畫",
+    "filterLocal": true,
+    "ruleSearch": {
+      "bookList": "@css:a.main-nav__anchor[href=\"../manga/\"]",
+      "name": "text##^.+$##寶可夢大集結 Pokémon UNITE",
+      "bookUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img.manga__page-image@src"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "@css:a.manga-card__title",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    }
+  }
+]

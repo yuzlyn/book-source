@@ -1,0 +1,228 @@
+[
+  {
+    "name": "古詩集 · 古文典籍",
+    "baseUrl": "https://www.gushiji.org/",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/guwen",
+    "ruleSearch": {
+      "bookList": "@css:.m-cate-box a[href^=\"/guwen/b\"]",
+      "name": "text##^.*《(.*)》$##$1",
+      "bookUrl": "href",
+      "author": "em@text"
+    },
+    "ruleToc": {
+      "chapterList": "@css:.plist li a[href^=\"/guwen/\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:.m-article-cn p@text"
+    }
+  },
+  {
+    "name": "國學夢 · 經史與小說",
+    "baseUrl": "https://www.guoxuemeng.com/",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/guoxue/",
+    "ruleSearch": {
+      "bookList": "@css:.ihot dd a[href*=\"/guoxue/\"]:not(:contains(白话文)), .fpic a[title]:has(img[src*=\"lcover\"]):not([title=\"四大名著\"])",
+      "name": "text",
+      "bookUrl": "href",
+      "coverUrl": "img@src"
+    },
+    "ruleToc": {
+      "chapterList": "@css:.gxllist4 li a[href$=\".html\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:.lacontent p@text"
+    }
+  },
+  {
+    "name": "古文島 · 古籍",
+    "baseUrl": "https://www.guwendao.net/",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/guwen/",
+    "ruleSearch": {
+      "bookList": "@css:#right1 a[href^=\"/guwen/book_\"]",
+      "name": "text",
+      "bookUrl": "href"
+    },
+    "ruleToc": {
+      "chapterList": "@css:a[href^=\"/guwen/bookv_\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:div.contson[id^=\"contson\"] p@text"
+    }
+  },
+  {
+    "name": "維基文庫 · 章回小說",
+    "baseUrl": "https://zh.wikisource.org/#novels",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/wiki/Portal:小说",
+    "ruleSearch": {
+      "bookList": "@css:#mw-content-text a[title=\"西遊記\"], #mw-content-text a[title=\"紅樓夢\"], #mw-content-text a[title=\"三國演義\"], #mw-content-text a[title=\"封神演義\"], #mw-content-text a[title=\"鏡花緣\"], #mw-content-text a[title=\"儒林外史\"]",
+      "name": "title",
+      "bookUrl": "href"
+    },
+    "ruleToc": {
+      "chapterList": "@css:#mw-content-text a[title*=\"/第\"][title$=\"回\"], #mw-content-text a[title^=\"封神演義/卷\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:.mw-parser-output > p, .mw-parser-output > dl > dd, .mw-parser-output > .poem p, .prp-pages-output p, .prp-pages-output > dl > dd, .prp-pages-output .mw-heading > h2@text##\\x{200B}##"
+    },
+    "header": {
+      "User-Agent": "DocBox/2.4.5 (https://github.com/yuzlyn/DocBox)"
+    }
+  },
+  {
+    "name": "維基文庫 · 魯迅",
+    "baseUrl": "https://zh.wikisource.org/#luxun",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/wiki/Author:魯迅",
+    "ruleSearch": {
+      "bookList": "@css:#mw-content-text a[title=\"吶喊\"], #mw-content-text a[title=\"彷徨\"], #mw-content-text a[title=\"朝花夕拾\"], #mw-content-text a[title=\"故事新編\"]",
+      "name": "title",
+      "bookUrl": "href",
+      "author": "title##^.+$##魯迅"
+    },
+    "ruleToc": {
+      "chapterList": "@css:.ws-summary li a[href^=\"/wiki/\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:.mw-parser-output > p, .mw-parser-output > dl > dd, .mw-parser-output > .poem p, .prp-pages-output p, .prp-pages-output > dl > dd, .prp-pages-output .mw-heading > h2@text##\\x{200B}##"
+    },
+    "header": {
+      "User-Agent": "DocBox/2.4.5 (https://github.com/yuzlyn/DocBox)"
+    }
+  },
+  {
+    "name": "Project Gutenberg · 中文 EPUB",
+    "baseUrl": "https://www.gutenberg.org/#zh",
+    "bookSourceGroup": "中文",
+    "filterLocal": true,
+    "searchUrl": "/browse/languages/zh",
+    "ruleSearch": {
+      "bookList": "@css:li.pgdbetext a[href^=\"/ebooks/\"]",
+      "name": "text",
+      "bookUrl": "href##^/ebooks/([0-9]+)$##/cache/epub/$1/pg$1.epub"
+    }
+  },
+  {
+    "name": "xkcd · 繁體中文",
+    "baseUrl": "https://xkcd.tw/",
+    "bookSourceGroup": "中文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/",
+    "ruleSearch": {
+      "bookList": "@css:#strip_list a[href^=\"/\"]",
+      "name": "text",
+      "bookUrl": "href"
+    },
+    "type": "comic",
+    "ruleContent": {
+      "content": "@css:img[src^=\"/strip/\"]@src"
+    }
+  },
+  {
+    "name": "Pepper&Carrot · 中文漫畫",
+    "baseUrl": "https://www.peppercarrot.com/cn/",
+    "bookSourceGroup": "中文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/cn/webcomics/peppercarrot.html",
+    "ruleSearch": {
+      "bookList": "@css:a#peppercarrot",
+      "name": "text",
+      "bookUrl": "href",
+      "author": "text##^.+$##David Revoy"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "-@css:figure.translated figcaption a[href*=\"/cn/webcomic/ep\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img[src*=\"/low-res/cn_Pepper-and-Carrot\"]@src"
+    },
+    "ruleBookInfo": {
+      "coverUrl": "a[href*=\"/webcomic/ep01_\"] img@src"
+    }
+  },
+  {
+    "name": "MiniFantasyTheater · 迷你奇幻劇場",
+    "baseUrl": "https://www.peppercarrot.com/en/#mini",
+    "bookSourceGroup": "英文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/en/webcomics/miniFantasyTheater.html",
+    "ruleSearch": {
+      "bookList": "@css:a#miniFantasyTheater",
+      "name": "text##^.+$##迷你奇幻劇場 MiniFantasyTheater",
+      "bookUrl": "href",
+      "author": "text##^.+$##David Revoy"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "-@css:figure figcaption a[href*=\"/en/miniFantasyTheater/\"]",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img.mft-cv-image[src*=\"/low-res/panels/\"]@src"
+    }
+  },
+  {
+    "name": "Sandra and Woo · 漫畫",
+    "baseUrl": "https://www.sandraandwoo.com/",
+    "bookSourceGroup": "英文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/archive/",
+    "ruleSearch": {
+      "bookList": "@css:a[href=\"/archive/\"][title]",
+      "name": "title##: Comic Archive$##",
+      "bookUrl": "href"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "-@css:.archive-title a:not([href*=\"/2000/01/01/\"])",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img[src^=\"/comics/\"]@src"
+    }
+  },
+  {
+    "name": "Gaia · 漫畫",
+    "baseUrl": "https://www.sandraandwoo.com/gaia/",
+    "bookSourceGroup": "英文漫畫",
+    "filterLocal": true,
+    "searchUrl": "/gaia/archive/",
+    "ruleSearch": {
+      "bookList": "@css:a[href=\"/gaia/archive/\"][title]",
+      "name": "title##: Comic Archive$##",
+      "bookUrl": "href"
+    },
+    "type": "comic",
+    "ruleToc": {
+      "chapterList": "-@css:.archive-title a:not([href*=\"/2000/01/01/\"])",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "@css:img[src^=\"/gaia/comics/\"]@src"
+    }
+  }
+]
