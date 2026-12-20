@@ -45,9 +45,11 @@ https://raw.githubusercontent.com/yuzlyn/book-source/main/DocBox-downloads.json
 
 「管理書源」會標示「需登入」或「可選擇登入」。點選書源 → 登入，核對 HTTPS 網域後再輸入帳密。請勿將帳號、密碼或 Cookie 寫入規則或傳到 GitHub。
 
-完整訂閱已包含 [Z-Library 實驗性規則](zlibrary.template.json)。首次使用進入「設定 → 書庫 → 管理書源 → Z-Library → 登入」，填入你已核對的 HTTPS 站點首頁並點「完成」。確認畫面顯示的網域後，再輸入帳密。`zlibrary.invalid` 是佔位網域，不會用它登入或搜尋。登入狀態只保留在記憶體，訂閱更新保留已設定的網址。舊版 `zlibrary+` 使用者請匯入完整訂閱並停用舊項目。
+完整訂閱已包含 [Z-Library 實驗性規則](zlibrary.template.json)。在 DocBox Android 2.4.5-test.14 起，進入「設定 → 書庫 → 管理書源 → Z-Library → 登入」，核對頁面上方的站點後即可輸入帳密。預設站點取自 [Z-Library 公開資料](https://mastodon.social/@Z_Lib_official)，點網址卡片可以更改。請先自行確認網域可信。登入狀態只保留在記憶體。
 
-只支援靜態結果與回傳登入 Cookie 的表單。瀏覽器驗證、額外驗證步驟或網站版面差異可能導致失敗。未以真實帳號驗證。
+`zlibrary.invalid` 是穩定的識別值。以網址匯入舊規則的使用者，第一次點登入時會從原訂閱讀取預設站點。已設定的網址會保留。若先前從檔案或貼上 JSON 匯入，請重新匯入新版規則。2.4.5-test.13 仍需手動填站點。
+
+只支援靜態結果與回傳登入 Cookie 的表單。若網站要求瀏覽器驗證，App 內的表單可能無法登入。未以真實帳號驗證。
 
 ## 中文與漫畫
 

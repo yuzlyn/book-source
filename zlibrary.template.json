@@ -14,7 +14,8 @@
       "gg_json_mode": "1",
       "redirectUrl": "{{origin}}"
     },
-    "userOrigin": true
+    "userOrigin": true,
+    "defaultOrigin": "https://z-lib.sk/"
   },
   "searchUrl": "/s/{{keyPath}}?page={{page}}",
   "ruleSearch": {
